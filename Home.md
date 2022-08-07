@@ -1,0 +1,1 @@
+This is meant to be an in depth guide on how to use Grump-Free-Framework.
