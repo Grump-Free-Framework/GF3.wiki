@@ -14,7 +14,7 @@ This line of code will contain the rendered view of whatever your module is tryi
 
 A template is a very powerful tool because of what it allows you to do. It has access to a ton of PHP variables, which you can access in unobtrusive custom HTML syntax. It also allows you to loop over arrays, do check statements, and run arbitrary PHP functions.
 
-Here are some common variables available in the template.
+Here are some common variables available in the template. This list is not exhaustive. You can access any variable set by F3's `set()` method.
 
 | Variable | Description |
 |---|---|
