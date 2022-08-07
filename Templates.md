@@ -10,7 +10,7 @@ All you truly need, is one line of code.
 
 This line of code will contain the rendered view of whatever your module is trying to load.
 
-## Utilizing a Template
+# Utilizing a Template
 
 A template is a very powerful tool because of what it allows you to do. It has access to a ton of PHP variables, which you can access in unobtrusive custom HTML syntax. It also allows you to loop over arrays, do check statements, and run arbitrary PHP functions.
 
